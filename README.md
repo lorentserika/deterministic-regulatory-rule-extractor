@@ -12,17 +12,20 @@ carries its source text, structured components, and the evidence behind every
 accept/review/reject decision. No generative models are used at extraction or
 validation time.
 
-## Repository layout
+## Repository layout (flat)
 
-| Path | Content |
+| Files | Content |
 |---|---|
-| `code/` | The exact frozen code of the reported run (433 files, `code/manifest.json` with SHA-256 hashes) |
-| `config/` | `requirements.lock.txt`, model inventory (`models.json`), run manifest, and the documented launcher `KIMI_KAIVITUSED.ps1` |
-| `results/` | Publication number sets (per-table old → new), validation summaries, filter-scenario analysis |
+| `rule_extractor.py`, `deterministic_rule_risk.py`, `negation_scope.py`, `bearer_expression.py`, … (`*.py`, `drivers/`, `out/`, `algorithm_review/`) | The exact frozen code of the reported run — see `manifest.json` (SHA-256 hashes of every file) |
+| `requirements.lock.txt`, `models.json`, `manifest.json`, `KIMI_KAIVITUSED.ps1` | Locked dependencies, model inventory, run manifest, documented launcher |
+| `publication_numbers.json` / `.csv` | Every reported number, old → new, with source and status (50 entries; tables 1–7, abstract, conclusions) |
+| `epa_metrics_fasttrack.json` | EPA corpus metrics: statuses, risk levels, 394-rule human evaluation cross-tabs, coverage audit |
+| `external_summary_fasttrack.json` | External corpora (EURO-5K, Maastricht/DataverseNL, Graham et al.): detection, acceptance, per-class agreement |
+| `filter_scenarios.json` | Evaluation-time post-hoc filters on accepted rules (e.g. "accepted AND low risk" — the article's formal-use policy) |
+| `singhal_summary.json` | Singhal–Breaux test corpus: 242 paragraphs, 302 rules (accepted 97 / review 56 / rejected 149), full re-extraction |
 | `LICENSE` | Apache License 2.0 (code) |
 | `LICENSE-CC-BY-4.0.txt` | CC BY 4.0 (documentation and result summaries) |
-| `NOTICE` | Attribution and citation request |
-| `CITATION.cff` | Machine-readable citation ("Cite this repository" button) |
+| `NOTICE`, `CITATION.cff`, `SECURITY_REDACTIONS.md` | Attribution & citation request, machine-readable citation, security note |
 
 ## Reported run (EPA full corpus)
 
@@ -38,9 +41,13 @@ validation time.
   (detection and acceptance protocol), plus the Singhal–Breaux test corpus
   for rule-level comparison against a shared gold standard
 
-See `results/` for the full per-table number sets and
-`results/filter_scenarios.json` for the evaluation-time filter analysis
-(e.g. the "accepted AND low risk" formal-use subset defined in the article).
+**Provenance note.** EPA and external-corpus JSON files are computed on the
+frozen extraction of 26 Nov 2026 re-validated with the final validator
+(fasttrack protocol); detection- and agreement-based figures are exact,
+status distributions reflect the final validator. A full re-extraction with
+the frozen code is underway to confirm the status-sensitive cells; the
+result files will be updated if any figure changes. The Singhal–Breaux
+numbers are already from a full re-extraction and are final.
 
 ## Reproducing
 
@@ -50,9 +57,9 @@ environment: same input, lexicon, parser models, code, and configuration
 always yield the same output. No sampling and no generative model is used
 during a run.
 
-`config/KIMI_KAIVITUSED.ps1` documents the exact environment and run stages
+`KIMI_KAIVITUSED.ps1` documents the exact environment and run stages
 (`verify`, `corpus`, `chunks`, `external`, `singhal`). The script first
-verifies the frozen source tree and input hashes (`code/manifest.json`),
+verifies the frozen source tree and input hashes (`manifest.json`),
 then executes the requested stage.
 
 Third-party evaluation corpora (EURO-5K, DataverseNL, Graham et al.,
