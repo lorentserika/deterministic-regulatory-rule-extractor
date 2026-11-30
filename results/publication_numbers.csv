@@ -1,0 +1,51 @@
+﻿koht,mooodik,vana,uus,seis,allikas_uus,markus
+Abstrakt,automaatkontrolli labinud / oigeks hinnatud,"173 / 163 (94,2%)","209 / 198 (94,7%)",MUUTUNUD,"calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",accepted-alamhulga tapsus tousis
+Jareldused (r.333),aktsepteeritud alamhulk,"163/173 (94,2%)","198/209 (94,7%)",MUUTUNUD,"calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",
+Jareldused (r.333),"394/329 (83,5%)","394/329 (83,5%)","394/329 (83,5%)",MUUTUMATU,"calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",ekstraktsioon ja inimhinnangud samad
+Tabel 1,LegalBERT P/R/F1,"90,6/97,1/93,7; 93,1",muutumatu,MUUTUMATU,-,ei kasuta ekstraktori ega kontrollija koodi
+Tabel 2 + r.121,meetodite ja kirjeklasside n,koik,muutumatud,MUUTUMATU,"calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)","ekstraktsioon sama: 39 267 kirjet, 12 303 struktureeritud"
+Tabel 2 markus (r.121),accepted,5 779,6 418,MUUTUNUD,"calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",+639
+Tabel 2 markus (r.121),review,2 364,1 754,MUUTUNUD,"calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",-610
+Tabel 2 markus (r.121),failed validation,4 160,4 131,MUUTUNUD,"calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",-29
+r.122,rejected-lipud top3,restr_mod 1530; action_pred 1169; arg_role 1064,restr_mod 1530; action_pred 1169; arg_role 1064,MUUTUMATU,"calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",sagedusjärjestus ja arvud samad; 4. on entity_preservation_risk 1026
+Tabel 3,meetodipohised read,koik (298/252 jne),muutumatud,MUUTUMATU,"calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",meetodi n ja inimhinnangud ei muutu
+Tabel 3 staatusrida,accepted,"173 / 163 / 94,2%","209 / 198 / 94,7%",MUUTUNUD,"calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",
+Tabel 3 staatusrida,review,"95 / 74 / 77,9%","62 / 42 / 67,7%",MUUTUNUD,"calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",
+Tabel 3 staatusrida,failed validation,"126 / 92 / 73,0%","123 / 89 / 72,4%",MUUTUNUD,"calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",
+Tabel 3 kokku,"394 / 329 / 83,5%",sama,sama,MUUTUMATU,"calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",
+r.190 tekst,oigete 329 staatusjaotus,163 acc / 74 rev / 92 rej,198 acc / 42 rev / 89 rej,MUUTUNUD,"calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",
+r.190 tekst,65 valest: review/rejected vs accepted,55 / 10,54 / 11,MUUTUNUD,"calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)","1 vale laks accepted->review (eituse parandus kaes ei, uldine liikumine)"
+tuletatud (pole artiklis),Fisher accepted-vs-teised,"p=2,1e-7","p=8,3e-11",MUUTUNUD,"calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)","acc vs rev p=1,2e-7; acc vs rej p=2,2e-8; rev vs rej p=0,61 - eristus tugevnes"
+5.6 katvus,"354/1747 (20,3%); 397 (22,7%)",sama,sama,MUUTUMATU,"calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",tekstiline vastendus ekstraktsioonist; taastub alles taiskoruse uusjooksul
+Tabel 4,24 150; 39 267; 12 303; 8 521; 18 443,sama,sama,MUUTUMATU,"calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",
+Tabel 5 EURO-5K,"tuvastus 93,4%",sama,sama,MUUTUMATU,calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl),
+Tabel 5 EURO-5K,>=1 acc (+),"61,4%","66,9% (1171/1751)",MUUTUNUD (paremaks),calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl),
+Tabel 5 EURO-5K,a/r/f,"49,4/22,4/28,2","58,7/13,0/28,3",MUUTUNUD,calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl),
+Tabel 5 DataverseNL,"tuvastus 80,2%; FP 14,2%",sama,sama,MUUTUMATU,calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl),
+Tabel 5 DataverseNL,>=1 acc (+),"39,6%","48,3% (383/793)",MUUTUNUD (paremaks),calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl),
+Tabel 5 DataverseNL,acc neg (%),"6,0%","7,1% (13/183)",MUUTUNUD (veidi halvemaks),calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl),
+Tabel 5 DataverseNL,a/r/f,"46,7/22,2/31,1","56,9/11,9/31,3",MUUTUNUD,calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl),
+Tabel 5 Graham,"tuvastus 60,5%; FP 37,2%",sama,sama,MUUTUMATU,calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl),
+Tabel 5 Graham,>=1 acc (+),"33,8%","34,1% (568/1664)",MUUTUNUD (veidi paremaks),calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl),
+Tabel 5 Graham,acc neg (%),"11,5%","21,3% (39/183)",MUUTUNUD (HALVEMAKS),calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl),negatiivsete tekstide tabamus aktsepteeritud reegliga kasvas; peamine kompromiss - autori otsus
+Tabel 5 Graham,a/r/f,"46,3/16,0/37,8","48,6/13,0/38,5",MUUTUNUD,calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl),
+Tabel 6,"tuvastusveerg + kooskola 98,2% (594/605)",sama,sama,MUUTUMATU,calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl),agree 527/50/17 muutumatu
+Tabel 6 acc-veerg,Obligation,"41,5%","51,7% (318/615)",MUUTUNUD (paremaks),calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl),
+Tabel 6 acc-veerg,Permission,"26,4%","27,4% (29/106)",MUUTUNUD (veidi paremaks),calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl),
+Tabel 6 acc-veerg,Prohibition,"47,6%","71,4% (15/21)",MUUTUNUD (paremaks),calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl),
+Tabel 6 acc-veerg,Right/Power/TIE,"47,8/44,4/20,0","47,8/44,4/20,0",MUUTUMATU,calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl),
+Tabel 6 acc-veerg,None,"6,0%","7,1% (13/183)",MUUTUNUD (veidi halvemaks),calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl),
+Tabel 7,aksepteerimise reeglid,617,648,MUUTUNUD,calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl),
+Tabel 7,staatusjaotus,acc 617; rev 213; fail 504,acc 648; rev 173; fail 513,MUUTUNUD,calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl),
+Tabel 7,tabamused pos,"60,5% / 33,8%","60,5% / 34,1%",MUUTUNUD (veidi paremaks),calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl),
+Tabel 7,tabamused neg,"37,2% / 11,5%","37,2% / 21,3%",MUUTUNUD (HALVEMAKS),calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl),
+Tabel 7,acc reeglitest pos lahtetekstiga,"96,6% (596/617)","93,4% (605/648)",MUUTUNUD (halvemaks),calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl),
+Tabel 7,kategooria kooskola koik,"85,7% (863/1007)","85,7% (863/1007)",MUUTUMATU,calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl),
+Tabel 7,kategooria kooskola acc,"87,2% (491/563)","85,9% (488/568)",MUUTUNUD (halvemaks),calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl),
+r.295 tekst,Graham vahemikud,"37,2->11,5 (neg); 60,5->33,8 (pos)","37,2->21,3 (neg); 60,5->34,1 (pos)",MUUTUNUD,calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl),
+5.8 Singhal,ekstraktori reeglid 242 loigul,334 reeglit (vana jooks; artiklis arvu pole),"302 reeglit: accepted 97, review 56, rejected 149",UUS TULEMUS,calculations/singhal/records.jsonl (taistaasekstraktsioon 242 loiku),"taistaasekstraktsioon; 229 reeglit tekstiliselt sama, 73 lisandunud/105 kadunud peamiselt umbers grupeerimise tottu; sailinud reeglitel review->accepted 14, accepted->review 3"
+5.8 Singhal,OR_061 maksekohustuse kontroll,accepted,accepted (sama),KONTROLLITUD,calculations/singhal/records.jsonl (taistaasekstraktsioon 242 loiku),
+5.8 Singhal,COPPA_020 'The internet shall be unlawful',accepted,accepted (IKKA!),HUMAN_REVIEW_PENDING,calculations/singhal/records.jsonl (taistaasekstraktsioon 242 loiku),teadaolev valepositiiv: agent 'The internet' parit pealkirjast; deterministlik kontroll ei püüa - kaaluda kaitset voi artiklis mainimist
+sisemine T1 risk x korrektsus,high/low/medium n,231/146/17,196/175/23,MUUTUNUD,"calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)","high oigete osakaal 75,8%->71,9%; low 93,8%->94,3%; medium 100%"
+sisemine T11,trusted low/medium laused,"n=4814, keskm 21,29","n=5373, keskm 20,98",MUUTUNUD,"calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",
+sisemine,riskitasemed koik 39 267,high 33 254 / low 5 268 / medium 745,sama,MUUTUMATU,"calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",

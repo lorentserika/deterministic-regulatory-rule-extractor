@@ -1,0 +1,141 @@
+{
+  "counts": {
+    "OR": {
+      "paragraphs": 63,
+      "paragraphs_with_rules": 50,
+      "paragraphs_with_accepted": 13,
+      "rules": 82,
+      "statuses": {
+        "rejected": 50,
+        "accepted": 19,
+        "review": 13
+      },
+      "methods": {
+        "deontic_modal": 39,
+        "constitutive_rule": 15,
+        "modalless_obligation": 10,
+        "enumerated_rule": 13,
+        "postposed_conditional": 5
+      }
+    },
+    "ALL": {
+      "paragraphs": 242,
+      "paragraphs_with_rules": 184,
+      "paragraphs_with_accepted": 67,
+      "rules": 302,
+      "statuses": {
+        "rejected": 149,
+        "accepted": 97,
+        "review": 56
+      },
+      "methods": {
+        "deontic_modal": 174,
+        "constitutive_rule": 47,
+        "modalless_obligation": 26,
+        "enumerated_rule": 48,
+        "postposed_conditional": 7
+      }
+    },
+    "MS": {
+      "paragraphs": 9,
+      "paragraphs_with_rules": 6,
+      "paragraphs_with_accepted": 2,
+      "rules": 9,
+      "statuses": {
+        "rejected": 6,
+        "accepted": 3
+      },
+      "methods": {
+        "enumerated_rule": 3,
+        "deontic_modal": 6
+      }
+    },
+    "VA": {
+      "paragraphs": 21,
+      "paragraphs_with_rules": 12,
+      "paragraphs_with_accepted": 5,
+      "rules": 20,
+      "statuses": {
+        "rejected": 9,
+        "review": 3,
+        "accepted": 8
+      },
+      "methods": {
+        "constitutive_rule": 2,
+        "enumerated_rule": 1,
+        "deontic_modal": 15,
+        "modalless_obligation": 2
+      }
+    },
+    "VT": {
+      "paragraphs": 43,
+      "paragraphs_with_rules": 33,
+      "paragraphs_with_accepted": 8,
+      "rules": 47,
+      "statuses": {
+        "rejected": 26,
+        "review": 10,
+        "accepted": 11
+      },
+      "methods": {
+        "constitutive_rule": 12,
+        "enumerated_rule": 9,
+        "deontic_modal": 25,
+        "modalless_obligation": 1
+      }
+    },
+    "UT": {
+      "paragraphs": 30,
+      "paragraphs_with_rules": 21,
+      "paragraphs_with_accepted": 6,
+      "rules": 37,
+      "statuses": {
+        "rejected": 16,
+        "review": 13,
+        "accepted": 8
+      },
+      "methods": {
+        "constitutive_rule": 3,
+        "modalless_obligation": 1,
+        "enumerated_rule": 12,
+        "deontic_modal": 20,
+        "postposed_conditional": 1
+      }
+    },
+    "WI": {
+      "paragraphs": 16,
+      "paragraphs_with_rules": 14,
+      "paragraphs_with_accepted": 5,
+      "rules": 21,
+      "statuses": {
+        "rejected": 12,
+        "accepted": 7,
+        "review": 2
+      },
+      "methods": {
+        "constitutive_rule": 4,
+        "deontic_modal": 14,
+        "modalless_obligation": 2,
+        "postposed_conditional": 1
+      }
+    },
+    "COPPA": {
+      "paragraphs": 60,
+      "paragraphs_with_rules": 48,
+      "paragraphs_with_accepted": 28,
+      "rules": 86,
+      "statuses": {
+        "accepted": 41,
+        "rejected": 30,
+        "review": 15
+      },
+      "methods": {
+        "constitutive_rule": 11,
+        "deontic_modal": 55,
+        "enumerated_rule": 10,
+        "modalless_obligation": 10
+      }
+    }
+  },
+  "interpretation": "Extraction and validation counts only; not semantic precision or recall against gold. Gold alignment not yet implemented."
+}

@@ -1,0 +1,41 @@
+{
+ "kirjeldus": "Hindamisajalised (post-hoc) lisafiltrid accepted-reeglitele; arvutatud fasttrack records_revalidated.jsonl pealt. Naitajad: tekstide osakaal, millel vahemalt iks filterlabiv reegel.",
+ "kuupaev": "2026-11-30",
+ "markus_bearer": "bearer_expression puudub vana ekstraktsiooni valiskorpusel - bearer-filter on arvutatav alles taiskoruse uusjooksul",
+ "stsenaariumid": {
+  "acc": {
+   "kirjeldus": "vaikimisi: vahemalt iks accepted-reegel (artikli T5/T7 praegune moot)",
+   "euro5k": {"pos": "1171/1751 = 66,9%", "neg": "1583/3502 = 45,2%"},
+   "minkova": {"pos": "383/793 = 48,3%", "neg": "13/183 = 7,1%"},
+   "graham": {"pos": "568/1664 = 34,1%", "neg": "39/183 = 21,3%"}
+  },
+  "acc_no_anaphora": {
+   "kirjeldus": "accepted ja reeglil EI OLE anaphora_risk lippu. Grahamil: 28% neg-tabamuste reeglitest kannab seda lippu vs 3% pos-tabamustel",
+   "euro5k": {"pos": "1080/1751 = 61,7%", "neg": "1431/3502 = 40,9%"},
+   "minkova": {"pos": "350/793 = 44,1%", "neg": "10/183 = 5,5%"},
+   "graham": {"pos": "556/1664 = 33,4%", "neg": "29/183 = 15,8%"}
+  },
+  "acc_low": {
+   "kirjeldus": "accepted JA madal riskitase = artikli r.89 formalization_eligible-poliitika ('Formaalseks kasutuseks sobivaks margitakse ainult aktsepteeritud ja madala riskiga valjund')",
+   "euro5k": {"pos": "939/1751 = 53,6%", "neg": "1190/3502 = 34,0%"},
+   "minkova": {"pos": "319/793 = 40,2%", "neg": "10/183 = 5,5%"},
+   "graham": {"pos": "387/1664 = 23,3%", "neg": "20/183 = 10,9%"}
+  },
+  "acc_lowmed": {
+   "kirjeldus": "accepted JA risk low voi medium",
+   "euro5k": {"pos": "1143/1751 = 65,3%", "neg": "1533/3502 = 43,8%"},
+   "minkova": {"pos": "383/793 = 48,3%", "neg": "13/183 = 7,1%"},
+   "graham": {"pos": "496/1664 = 29,8%", "neg": "32/183 = 17,5%"}
+  }
+ },
+ "vordlus_vana_artikliga": {
+  "graham_vana": {"pos": "33,8%", "neg": "11,5%"},
+  "jareldus": "acc_low annab Grahamil neg 10,9% (parem kui publitseeritud 11,5%), kuid pos langeb 23,3%-le; acc_no_anaphora sailitab pos-katvuse (33,4%) ja langetab neg 15,8%-le (endiselt ule vana 11,5%)"
+ },
+ "graham_lipuanaluus": {
+  "accepted_reegleid_pos_tekstidel": 605,
+  "accepted_reegleid_neg_tekstidel": 43,
+  "anaphora_risk": {"neg_reeglitel": "12/43 (28%)", "pos_reeglitel": "3%"},
+  "markus": "lepingutekstide mitte-normatiivsetes lausetes voiavad anafoorsed subjektid ('it', 'they', 'such party') vale-agendina aktsepteerituks paaseda"
+ }
+}

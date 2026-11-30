@@ -1,0 +1,138 @@
+{
+ "euro5k": {
+  "n": 5253,
+  "pos_n": 1751,
+  "neg_n": 3502,
+  "pos_hit": 1636,
+  "neg_hit": 2560,
+  "pos_acc": 1171,
+  "neg_acc": 1583,
+  "rules": 4834,
+  "gates": {
+   "accepted": 2838,
+   "rejected": 1367,
+   "review": 629
+  },
+  "accepted_on_pos": 1206
+ },
+ "minkova": {
+  "n": 976,
+  "pos_n": 793,
+  "neg_n": 183,
+  "pos_hit": 636,
+  "neg_hit": 26,
+  "pos_acc": 383,
+  "neg_acc": 13,
+  "rules": 707,
+  "gates": {
+   "review": 84,
+   "rejected": 221,
+   "accepted": 402
+  },
+  "accepted_on_pos": 388
+ },
+ "graham": {
+  "n": 1847,
+  "pos_n": 1664,
+  "neg_n": 183,
+  "pos_hit": 1007,
+  "neg_hit": 68,
+  "pos_acc": 568,
+  "neg_acc": 39,
+  "rules": 1334,
+  "gates": {
+   "rejected": 513,
+   "accepted": 648,
+   "review": 173
+  },
+  "accepted_on_pos": 605
+ },
+ "minkova_categories": {
+  "None": {
+   "n": 183,
+   "hits": 26,
+   "accepted": 13,
+   "agree": null,
+   "modal_counts": {
+    "obligation": 20,
+    "constitutive": 11,
+    "permission": 1
+   }
+  },
+  "Obligation": {
+   "n": 615,
+   "hits": 532,
+   "accepted": 318,
+   "agree": 527,
+   "modal_counts": {
+    "obligation": 560,
+    "permission": 3,
+    "constitutive": 1,
+    "explicit_conditional": 1,
+    "recommendation": 2
+   }
+  },
+  "Prohibition": {
+   "n": 21,
+   "hits": 18,
+   "accepted": 15,
+   "agree": 17,
+   "modal_counts": {
+    "prohibition": 17,
+    "exemption": 1,
+    "obligation": 1
+   }
+  },
+  "Permission": {
+   "n": 106,
+   "hits": 55,
+   "accepted": 29,
+   "agree": 50,
+   "modal_counts": {
+    "permission": 50,
+    "explicit_conditional": 3,
+    "obligation": 4,
+    "exemption": 1
+   }
+  },
+  "Right": {
+   "n": 23,
+   "hits": 15,
+   "accepted": 11,
+   "agree": null,
+   "modal_counts": {
+    "obligation": 12,
+    "prohibition": 2,
+    "permission": 1
+   }
+  },
+  "TIE": {
+   "n": 10,
+   "hits": 6,
+   "accepted": 2,
+   "agree": null,
+   "modal_counts": {
+    "obligation": 1,
+    "permission": 2,
+    "exemption": 1,
+    "prohibition": 2
+   }
+  },
+  "Power": {
+   "n": 18,
+   "hits": 10,
+   "accepted": 8,
+   "agree": null,
+   "modal_counts": {
+    "obligation": 4,
+    "permission": 6
+   }
+  }
+ },
+ "graham_agreement": {
+  "all": 863,
+  "hits": 1007,
+  "accepted": 488,
+  "acc_hits": 568
+ }
+}

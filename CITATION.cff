@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software or its artifacts in academic work,
+  please cite it as below.
+title: >-
+  Deterministic Regulatory-Rule Extraction with Auditable
+  Error-Driven Refinement — code and evaluation artifacts
+authors:
+  - family-names: Lorents
+    given-names: Erika
+    affiliation: University of Tartu
+    email: erika.lorents@ut.ee
+type: software
+year: 2026
+repository-code: >-
+  https://github.com/lorentserika/deterministic-regulatory-rule-extractor
+license: Apache-2.0
+preferred-citation:
+  type: article
+  title: >-
+    Deterministic Regulatory-Rule Extraction with Auditable
+    Error-Driven Refinement
+  authors:
+    - family-names: Lorents
+      given-names: Erika
+      affiliation: University of Tartu
+      email: erika.lorents@ut.ee
+  year: 2026
+  notes: >-
+    LNCS submission. Article text available in Estonian; please
+    check the repository README for the current publication status
+    and DOI once assigned.

@@ -1,0 +1,537 @@
+{
+  "korpus_uus": {
+    "allikas": [
+      "publication_final_20261130\\calculations\\fasttrack\\corpus\\part00.jsonl",
+      "publication_final_20261130\\calculations\\fasttrack\\corpus\\part01.jsonl",
+      "publication_final_20261130\\calculations\\fasttrack\\corpus\\part02.jsonl",
+      "publication_final_20261130\\calculations\\fasttrack\\corpus\\part03.jsonl",
+      "publication_final_20261130\\calculations\\fasttrack\\corpus\\part04.jsonl",
+      "publication_final_20261130\\calculations\\fasttrack\\corpus\\part05.jsonl",
+      "publication_final_20261130\\calculations\\fasttrack\\corpus\\part06.jsonl",
+      "publication_final_20261130\\calculations\\fasttrack\\corpus\\part07.jsonl"
+    ],
+    "segmente_ekstraktimisel": 24150,
+    "checkpoint_jaotus": {
+      "zero_rules": 20478,
+      "ok": 3672
+    },
+    "segmente_reegliga": 3672,
+    "reegleid_kokku": 39267,
+    "risk_errors": 0,
+    "process_row_vead": [],
+    "meetodite_jaotus": {
+      "hint_fallback": 18443,
+      "deontic_modal": 7472,
+      "explicit_conditional": 767,
+      "postposed_conditional": 561,
+      "operational_signal": 1058,
+      "conditional_unresolved": 8521,
+      "modalless_obligation": 2155,
+      "constitutive_rule": 136,
+      "soft_modal": 120,
+      "heading_conditional": 34
+    },
+    "riskitasemete_jaotus": {
+      "high": 33254,
+      "low": 5268,
+      "medium": 745
+    },
+    "kontrollistaatuse_jaotus": {
+      "rejected": 25459,
+      "review": 7390,
+      "accepted": 6418
+    },
+    "duplikaat_grupiga": 1225,
+    "hint_fallback_ridu": 18443,
+    "conditional_unresolved_ridu": 8521,
+    "soft_modal_ridu": 120
+  },
+  "T6_etalon_vs_det_UUS": {
+    "gold_ok_kinnitatud": 1747,
+    "gold_segmente": 945,
+    "det_reegleid_unikaalseid": 5530,
+    "det_reegleid_direct_only": 5036,
+    "det_staatuste_jaotus_raw": {
+      "direct": 10875,
+      "unique_inferred": 1083
+    },
+    "forward_gold_kaetud_koik_staatused": 397,
+    "forward_recall_koik": 0.2272,
+    "forward_gold_kaetud_direct_only": 354,
+    "forward_recall_direct_only": 0.2026,
+    "forward_katmata_direct_only": 1393,
+    "reverse_det_kask_vastega": 843,
+    "reverse_det_ilma_vasteta": 4687,
+    "reverse_ilma_vasteta_osakaal": 0.8476,
+    "gold_mitu_det_vastet_jaotus": {
+      "0": 1350,
+      "1": 318,
+      "2": 62,
+      "3": 10,
+      "4": 3,
+      "5": 4
+    },
+    "moot": "gold sisusõnade osa, mille parim samasegmendiline kandidaat katab >= 0.5",
+    "vana_vordlus_302_1747": "vana jooks: 302/1747=17,3% direct-only; koos unique_inferred 328/1747=18,8% — uued arvud on uue ekstraktori tulemus"
+  },
+  "T7_baasmeetod_UUS": {
+    "laused_S982": 67194,
+    "modaalsed_lausad": 18095,
+    "modaalsete_osakaal_lausetest": 0.2693,
+    "fallback_lauseid_S982": 1349,
+    "baas_meetod": {
+      "kirjeldus": "lause sisaldab modaalverbi -> norm",
+      "recall_gold": 790,
+      "recall_maar": 0.4522,
+      "modaalseid_lauseid_ilma_gold_vasteta": 16894,
+      "fp_ulempiir_osakaal": 0.9336
+    },
+    "meie_ekstraktor": {
+      "v1_struktureeritud_iga_risk": {
+        "gold_kaetud": 397,
+        "recall": 0.2272,
+        "reegleid": 5530
+      },
+      "v1b_direct_only_artikli_moot": {
+        "gold_kaetud": 354,
+        "recall": 0.2026,
+        "reegleid": 5036
+      },
+      "v2_ainult_low_medium": {
+        "gold_kaetud": 244,
+        "recall": 0.1397,
+        "reegleid": 2798
+      },
+      "v3_kaasa_fallback": {
+        "gold_kaetud": 422,
+        "recall": 0.2416
+      }
+    },
+    "markus_fp": "982 segmendil pole negatiivseid märgendusi; 'FP-ülempiir' eeldab, et kaskaadi etalon on ammendav — tegelik FP-määr on madalam, sest etalon pole täielik."
+  },
+  "T11_lausepikkused_UUS": {
+    "fallback_vihjelaused_unikaalsed": {
+      "n": 17254,
+      "mediaan": 23.0,
+      "kvartiilid": [
+        15,
+        23,
+        33
+      ],
+      "p90": 46,
+      "keskmine": 28.2
+    },
+    "reegliga_kaetud_laused": {
+      "n": 16235,
+      "mediaan": 23,
+      "kvartiilid": [
+        16,
+        23,
+        32
+      ],
+      "p90": 43,
+      "keskmine": 26.01
+    },
+    "trusted_low_medium_lahtelaused": {
+      "n": 5373,
+      "mediaan": 19,
+      "kvartiilid": [
+        13,
+        19,
+        26
+      ],
+      "p90": 35,
+      "keskmine": 20.98
+    },
+    "katvus_pikkusriba_kaupa": {
+      "1-10": {
+        "kaetud_lauseid": 1340,
+        "fallback_lauseid": 1862,
+        "katmise_osakaal": 0.4185
+      },
+      "11-20": {
+        "kaetud_lauseid": 5585,
+        "fallback_lauseid": 5495,
+        "katmise_osakaal": 0.5041
+      },
+      "21-30": {
+        "kaetud_lauseid": 4802,
+        "fallback_lauseid": 4813,
+        "katmise_osakaal": 0.4994
+      },
+      "31-50": {
+        "kaetud_lauseid": 3615,
+        "fallback_lauseid": 3739,
+        "katmise_osakaal": 0.4916
+      },
+      "51-max": {
+        "kaetud_lauseid": 893,
+        "fallback_lauseid": 1345,
+        "katmise_osakaal": 0.399
+      }
+    }
+  },
+  "T8_soft_modal_UUS": {
+    "soft_modal_taiskorpus": 120,
+    "valimipopulatsiooni_meetodid_uus": {
+      "deontic_modal": 3540,
+      "modalless_obligation": 879,
+      "explicit_conditional": 319,
+      "postposed_conditional": 233,
+      "operational_signal": 504,
+      "heading_conditional": 10,
+      "constitutive_rule": 45
+    },
+    "soft_modal_valimipopulatsioonis": 0,
+    "jareldus": "soft_modal-reeglid renderduvad ainult RULE_EXTRACTOR_ENABLE_SOFT=1 korral (täiskorpuse tase); 982 hindamispopulatsioon ja 405 valimiraam on kõva passi omad — tasemed on artikli disainis eristatud"
+  },
+  "T4_codeaccord_MUUTUMATU": {
+    "staatus": "ei arvutata uuesti",
+    "pohjendus": "CodeAccordi žanripõhiste päästikute detektor (out/genre_triggers_reeval.json) ei kasuta rule_extractor/deterministic_rule_risk koodi — tulemus sõltub ainult väliskorpusest ja päästikute leksikonist",
+    "lahtefail": "out/genre_triggers_reeval.json"
+  },
+  "T5_183_negatiivi_MUUTUMATU": {
+    "staatus": "ei arvutata uuesti",
+    "pohjendus": "183 negatiivi provenants (minkova_ext, 3 annotaatorit, majority vote) on välisandmestiku omadus — ei sõltu ekstraktori ega kontrollija koodist",
+    "lahtefail": "analysis/judge_improvement_20261007/_detektor_data/"
+  },
+  "T9_a_tier_stabiilsus": {
+    "staatus": "ei arvutata uuesti — ajalooline versioonidevaheline audit",
+    "pohjendus": "a_tier_stability.jsonl võrdles KAHT koodiversiooni; lõpliku süsteemi tulemuste raames on see tööauditi artefakt, mitte artikli mõõdik"
+  },
+  "T10_riskikaalud": {
+    "risk_version": "5.8",
+    "laved": {
+      "high_kui_score>=": 5,
+      "medium_kui_score>=": 2,
+      "low": "score < 2",
+      "automaatne_high": "semantic/acceptance status in {fail, review, rejected}"
+    },
+    "vaikimisi_kaal_tundmatule_lipule": 2,
+    "kaalude_jaotus": {
+      "6": 42,
+      "4": 12,
+      "3": 16,
+      "2": 6,
+      "5": 6,
+      "1": 2
+    }
+  },
+  "405B_juhtumite_jarelkontroll_ja_valitud_valjundid": {
+    "status": "computed",
+    "case_followup": {
+      "n": 405,
+      "verdicts": {
+        "not_ok": 75,
+        "ok": 330
+      },
+      "ok_fraction": 0.8148148148148148,
+      "meaning": "Vana 405 juhtumi järelkontroll, mitte uue populatsiooni precision/recall",
+      "without_selected_output": 10,
+      "without_output_assessments": {
+        "no_correct_replacement_identified": 8,
+        "justified_removal": 2
+      },
+      "verdict_interpretation": "Salvestatud ok/not_ok ei mõõda eemaldamise õigsust. Põhjendatud eemaldamised on eraldi ega ole automaatselt ekstraktori vead.",
+      "with_valid_selected_output": 395,
+      "selected_from_different_source_row": 6
+    },
+    "selected_output_evaluation": {
+      "n_unique_outputs": 394,
+      "verdicts": {
+        "ok": 329,
+        "not_ok": 65
+      },
+      "observed_correct_fraction": 0.8350253807106599,
+      "scope": "Vana valimi kaudu valitud olemasolevad uued väljundid; kirjeldav tulemus, mitte uue populatsiooni juhuvalimi täpsushinnang",
+      "duplicate_case_links": 1,
+      "conflicting_output_labels": 0,
+      "same_source_subset": {
+        "n": 388,
+        "verdicts": {
+          "ok": 326,
+          "not_ok": 62
+        }
+      },
+      "risk_cross_tab": {
+        "low": {
+          "ok": 165,
+          "not_ok": 10
+        },
+        "medium": {
+          "ok": 23
+        },
+        "high": {
+          "not_ok": 55,
+          "ok": 141
+        }
+      },
+      "gate_cross_tab": {
+        "accepted": {
+          "ok": 198,
+          "not_ok": 11
+        },
+        "review": {
+          "not_ok": 20,
+          "ok": 42
+        },
+        "rejected": {
+          "not_ok": 34,
+          "ok": 89
+        }
+      }
+    },
+    "review_coverage": {
+      "carryover_cases": 254,
+      "human_answer_cases": 151,
+      "unselected_outputs_same_rows": 4038,
+      "unselected_with_additional_explicit_human_label": 17,
+      "unselected_without_explicit_human_label": 4021
+    },
+    "population_precision": {
+      "value": null,
+      "status": "not_estimated",
+      "reason": "Uue populatsiooni kaasamistõenäosused/hindamisvalim puuduvad; vana valimi järelvastendusele ei saa lihtsalt uusi meetodikaale rakendada."
+    },
+    "provenance": {
+      "fresh_405\\mapping_cases.jsonl": "cc744188f95bdfce5f2b1ba67701af04f3d529eb8b42b148942d8a5bbf5c5dd4",
+      "fresh_405\\human_review_answers.jsonl": "4ddeb4ad692f12454f9963dca7248b3fee7df41466ad666821e5f43d4e454418"
+    },
+    "artifacts": "metrics\\fresh_evaluation"
+  },
+  "T1_risk_x_korrektsus_fresh_selected_outputs": {
+    "cross_tab": {
+      "low": {
+        "ok": 165,
+        "not_ok": 10
+      },
+      "medium": {
+        "ok": 23
+      },
+      "high": {
+        "not_ok": 55,
+        "ok": 141
+      }
+    },
+    "descriptive_rates": {
+      "low": {
+        "n": 175,
+        "ok": 165,
+        "not_ok": 10,
+        "observed_correct_fraction": 0.9428571428571428
+      },
+      "medium": {
+        "n": 23,
+        "ok": 23,
+        "not_ok": 0,
+        "observed_correct_fraction": 1.0
+      },
+      "high": {
+        "n": 196,
+        "ok": 141,
+        "not_ok": 55,
+        "observed_correct_fraction": 0.7193877551020408
+      }
+    },
+    "n": 394,
+    "scope": "Vana valimi kaudu valitud olemasolevad uued väljundid; kirjeldav tulemus, mitte uue populatsiooni juhuvalimi täpsushinnang"
+  },
+  "T2_gate_x_korrektsus_fresh_selected_outputs": {
+    "cross_tab": {
+      "accepted": {
+        "ok": 198,
+        "not_ok": 11
+      },
+      "review": {
+        "not_ok": 20,
+        "ok": 42
+      },
+      "rejected": {
+        "not_ok": 34,
+        "ok": 89
+      }
+    },
+    "descriptive_rates": {
+      "accepted": {
+        "n": 209,
+        "ok": 198,
+        "not_ok": 11,
+        "observed_correct_fraction": 0.9473684210526315
+      },
+      "review": {
+        "n": 62,
+        "ok": 42,
+        "not_ok": 20,
+        "observed_correct_fraction": 0.6774193548387096
+      },
+      "rejected": {
+        "n": 123,
+        "ok": 89,
+        "not_ok": 34,
+        "observed_correct_fraction": 0.7235772357723578
+      }
+    },
+    "n": 394,
+    "scope": "Vana valimi kaudu valitud olemasolevad uued väljundid; kirjeldav tulemus, mitte uue populatsiooni juhuvalimi täpsushinnang"
+  },
+  "T3_population_precision_fresh": {
+    "value": null,
+    "status": "not_estimated",
+    "reason": "Uue populatsiooni kaasamistõenäosused/hindamisvalim puuduvad; vana valimi järelvastendusele ei saa lihtsalt uusi meetodikaale rakendada."
+  },
+  "historical_frame_audit": {
+    "T1_risk_x_korrektsus_frozen405": {
+      "levels": {
+        "low": {
+          "n": 175,
+          "ok": 159,
+          "precision": 0.9086,
+          "wilson95": [
+            0.8567,
+            0.9429
+          ]
+        },
+        "medium": {
+          "n": 20,
+          "ok": 19,
+          "precision": 0.95,
+          "wilson95": [
+            0.7639,
+            0.9911
+          ]
+        },
+        "high": {
+          "n": 210,
+          "ok": 150,
+          "precision": 0.7143,
+          "wilson95": [
+            0.6498,
+            0.7711
+          ]
+        }
+      },
+      "markus": "riskitase on UUE kontrollija (v5.8) oma külmutatud vanadel reeglitel; inimverdiktid muutumatud",
+      "trusted_low_medium": {
+        "n": 195,
+        "ok": 178,
+        "precision": 0.9128,
+        "wilson95": [
+          0.8648,
+          0.9449
+        ]
+      },
+      "all": {
+        "n": 405,
+        "ok": 328,
+        "precision": 0.8099,
+        "wilson95": [
+          0.7688,
+          0.8451
+        ]
+      },
+      "eristusvoime_fisher": {
+        "low_medium": "178/195",
+        "high": "150/210",
+        "odds_ratio": 4.188,
+        "p_vaartus": 0.0,
+        "leid": "low+medium 178/195 (91.3%) vs high 150/210 (71.4%), Fisher p=0.000"
+      }
+    },
+    "T2_gate_x_korrektsus_frozen405": {
+      "gatejaotus": {
+        "pass": {
+          "n": 205,
+          "ok": 187,
+          "not_ok": 18
+        },
+        "review": {
+          "n": 65,
+          "ok": 41,
+          "not_ok": 24
+        },
+        "fail": {
+          "n": 135,
+          "ok": 100,
+          "not_ok": 35
+        }
+      },
+      "risttabel": {
+        "pass/ok": 187,
+        "pass/not_ok": 18,
+        "review/ok": 41,
+        "review/not_ok": 24,
+        "fail/ok": 100,
+        "fail/not_ok": 35
+      },
+      "markus": "värav (D0–D4 acceptance) uue kontrollijaga, verdiktid külmutatud",
+      "veatuvastus": {
+        "not_ok_kokku": 77,
+        "not_ok_review_voi_fail": 59,
+        "maar": 0.7662
+      },
+      "liigsed_tagasilukkamised": {
+        "ok_kokku": 328,
+        "ok_review_voi_fail": 141,
+        "maar": 0.4299
+      },
+      "eristusvoime_pass_vs_muud_fisher": {
+        "pass": "187/205",
+        "review_fail": "141/200",
+        "odds_ratio": 4.347,
+        "p_vaartus": 0.0,
+        "leid": "pass 187/205 (91.2%) vs review+fail 141/200 (70.5%), Fisher p=0.000"
+      }
+    },
+    "T3_bootstrap_frozen405": {
+      "segmente_valimis": 207,
+      "reegleid_segmendi_kohta": 1.96,
+      "punkthinnang": 0.8099,
+      "klasterbootstrap95": [
+        0.765,
+        0.8513
+      ],
+      "wilson95_vordlus": [
+        0.7688,
+        0.8451
+      ],
+      "kihiline_klasterbootstrap95_kaalutud": [
+        0.768,
+        0.8525
+      ],
+      "kihiline_kaalutud_punkthinnang": 0.8101,
+      "kaalude_allikas": "KÜLMUTATUD valimiraam (vana populatsioon 4147, summary405 per_meetod pop) — uus kaalutud täpsus eeldab uue populatsiooni ja uusi inimhinnanguid",
+      "markus": "bootstrap kasutab ainult verdikte (koodist sõltumatu), seega klaster-tulemus on identne varasemaga; kaalud on külmutatud raami omad"
+    }
+  },
+  "kontekst": {
+    "valimi_riskijaotus_frozen405": {
+      "high": 210,
+      "low": 175,
+      "medium": 20
+    },
+    "S982_det_risk_jaotus_uus": {
+      "medium": 355,
+      "high": 2732,
+      "low": 2443
+    },
+    "S982_koostis": {
+      "segmente": 982,
+      "gold_ok_segmente": 945,
+      "det_reegleid_unikaalseid_uus": 5530,
+      "det_reegleid_raw_statused_uus": 11958
+    },
+    "tasemete_markus": "chunk-tase (kõva pass) -> 405 valimiraam ja 982 hindamispopulatsioon; healed-tase (all-hints) -> täiskorpuse katvus/fallback. Tasemeid EI liideta."
+  },
+  "computation_provenance": {
+    "script_sha256": {
+      "compute_metrics.py": "b7f5d89c372d56d07fa548a454ca28e5f9e7e419e755d12e6f094eda4710640a",
+      "fresh_evaluation.py": "e7eade54bb09c815f458130f9b20128434b6fb8b91a80a48ca6f0cbb84f7088b"
+    },
+    "run_manifest": "publication_final_20261130\\calculations\\fasttrack\\manifest\\manifest.json",
+    "fresh_label_provenance": {
+      "fresh_405\\mapping_cases.jsonl": "cc744188f95bdfce5f2b1ba67701af04f3d529eb8b42b148942d8a5bbf5c5dd4",
+      "fresh_405\\human_review_answers.jsonl": "4ddeb4ad692f12454f9963dca7248b3fee7df41466ad666821e5f43d4e454418"
+    },
+    "inference_scope": "Fresh selected outputs are descriptive; no population precision or inferential claim."
+  }
+}

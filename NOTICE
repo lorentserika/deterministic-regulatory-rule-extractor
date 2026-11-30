@@ -1,0 +1,15 @@
+Deterministic Regulatory-Rule Extraction with Auditable Error-Driven Refinement
+Copyright 2026 Erika Lorents, University of Tartu
+
+This product includes software developed by Erika Lorents for the research
+described in the article "Deterministic Regulatory-Rule Extraction with
+Auditable Error-Driven Refinement" (LNCS submission, 2026).
+
+If you use this code, its outputs, or its evaluation artifacts in academic
+work, please cite the article. A ready-made citation is provided in
+CITATION.cff and via the "Cite this repository" button on GitHub.
+
+Third-party datasets used in the evaluation (EURO-5K, Maastricht/DataverseNL
+deontic corpus, Graham et al. contract corpus, Singhal-Breaux test corpus)
+are NOT part of this distribution and remain subject to their own licenses
+and terms; please obtain them from their original sources.

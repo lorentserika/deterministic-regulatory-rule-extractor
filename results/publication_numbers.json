@@ -1,0 +1,456 @@
+{
+ "versioon": "fasttrack (vana ekstraktsioon + loplik valideerija 5.8/3.12/1.4; Singhal taistaasekstraktsioon)",
+ "kuupaev": "2026-11-30",
+ "kirjed": [
+  {
+   "koht": "Abstrakt",
+   "mooodik": "automaatkontrolli labinud / oigeks hinnatud",
+   "vana": "173 / 163 (94,2%)",
+   "uus": "209 / 198 (94,7%)",
+   "seis": "MUUTUNUD",
+   "allikas_uus": "calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",
+   "markus": "accepted-alamhulga tapsus tousis"
+  },
+  {
+   "koht": "Jareldused (r.333)",
+   "mooodik": "aktsepteeritud alamhulk",
+   "vana": "163/173 (94,2%)",
+   "uus": "198/209 (94,7%)",
+   "seis": "MUUTUNUD",
+   "allikas_uus": "calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",
+   "markus": ""
+  },
+  {
+   "koht": "Jareldused (r.333)",
+   "mooodik": "394/329 (83,5%)",
+   "vana": "394/329 (83,5%)",
+   "uus": "394/329 (83,5%)",
+   "seis": "MUUTUMATU",
+   "allikas_uus": "calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",
+   "markus": "ekstraktsioon ja inimhinnangud samad"
+  },
+  {
+   "koht": "Tabel 1",
+   "mooodik": "LegalBERT P/R/F1",
+   "vana": "90,6/97,1/93,7; 93,1",
+   "uus": "muutumatu",
+   "seis": "MUUTUMATU",
+   "allikas_uus": "-",
+   "markus": "ei kasuta ekstraktori ega kontrollija koodi"
+  },
+  {
+   "koht": "Tabel 2 + r.121",
+   "mooodik": "meetodite ja kirjeklasside n",
+   "vana": "koik",
+   "uus": "muutumatud",
+   "seis": "MUUTUMATU",
+   "allikas_uus": "calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",
+   "markus": "ekstraktsioon sama: 39 267 kirjet, 12 303 struktureeritud"
+  },
+  {
+   "koht": "Tabel 2 markus (r.121)",
+   "mooodik": "accepted",
+   "vana": "5 779",
+   "uus": "6 418",
+   "seis": "MUUTUNUD",
+   "allikas_uus": "calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",
+   "markus": "+639"
+  },
+  {
+   "koht": "Tabel 2 markus (r.121)",
+   "mooodik": "review",
+   "vana": "2 364",
+   "uus": "1 754",
+   "seis": "MUUTUNUD",
+   "allikas_uus": "calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",
+   "markus": "-610"
+  },
+  {
+   "koht": "Tabel 2 markus (r.121)",
+   "mooodik": "failed validation",
+   "vana": "4 160",
+   "uus": "4 131",
+   "seis": "MUUTUNUD",
+   "allikas_uus": "calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",
+   "markus": "-29"
+  },
+  {
+   "koht": "r.122",
+   "mooodik": "rejected-lipud top3",
+   "vana": "restr_mod 1530; action_pred 1169; arg_role 1064",
+   "uus": "restr_mod 1530; action_pred 1169; arg_role 1064",
+   "seis": "MUUTUMATU",
+   "allikas_uus": "calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",
+   "markus": "sagedusjärjestus ja arvud samad; 4. on entity_preservation_risk 1026"
+  },
+  {
+   "koht": "Tabel 3",
+   "mooodik": "meetodipohised read",
+   "vana": "koik (298/252 jne)",
+   "uus": "muutumatud",
+   "seis": "MUUTUMATU",
+   "allikas_uus": "calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",
+   "markus": "meetodi n ja inimhinnangud ei muutu"
+  },
+  {
+   "koht": "Tabel 3 staatusrida",
+   "mooodik": "accepted",
+   "vana": "173 / 163 / 94,2%",
+   "uus": "209 / 198 / 94,7%",
+   "seis": "MUUTUNUD",
+   "allikas_uus": "calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",
+   "markus": ""
+  },
+  {
+   "koht": "Tabel 3 staatusrida",
+   "mooodik": "review",
+   "vana": "95 / 74 / 77,9%",
+   "uus": "62 / 42 / 67,7%",
+   "seis": "MUUTUNUD",
+   "allikas_uus": "calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",
+   "markus": ""
+  },
+  {
+   "koht": "Tabel 3 staatusrida",
+   "mooodik": "failed validation",
+   "vana": "126 / 92 / 73,0%",
+   "uus": "123 / 89 / 72,4%",
+   "seis": "MUUTUNUD",
+   "allikas_uus": "calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",
+   "markus": ""
+  },
+  {
+   "koht": "Tabel 3 kokku",
+   "mooodik": "394 / 329 / 83,5%",
+   "vana": "sama",
+   "uus": "sama",
+   "seis": "MUUTUMATU",
+   "allikas_uus": "calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",
+   "markus": ""
+  },
+  {
+   "koht": "r.190 tekst",
+   "mooodik": "oigete 329 staatusjaotus",
+   "vana": "163 acc / 74 rev / 92 rej",
+   "uus": "198 acc / 42 rev / 89 rej",
+   "seis": "MUUTUNUD",
+   "allikas_uus": "calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",
+   "markus": ""
+  },
+  {
+   "koht": "r.190 tekst",
+   "mooodik": "65 valest: review/rejected vs accepted",
+   "vana": "55 / 10",
+   "uus": "54 / 11",
+   "seis": "MUUTUNUD",
+   "allikas_uus": "calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",
+   "markus": "1 vale laks accepted->review (eituse parandus kaes ei, uldine liikumine)"
+  },
+  {
+   "koht": "tuletatud (pole artiklis)",
+   "mooodik": "Fisher accepted-vs-teised",
+   "vana": "p=2,1e-7",
+   "uus": "p=8,3e-11",
+   "seis": "MUUTUNUD",
+   "allikas_uus": "calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",
+   "markus": "acc vs rev p=1,2e-7; acc vs rej p=2,2e-8; rev vs rej p=0,61 - eristus tugevnes"
+  },
+  {
+   "koht": "5.6 katvus",
+   "mooodik": "354/1747 (20,3%); 397 (22,7%)",
+   "vana": "sama",
+   "uus": "sama",
+   "seis": "MUUTUMATU",
+   "allikas_uus": "calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",
+   "markus": "tekstiline vastendus ekstraktsioonist; taastub alles taiskoruse uusjooksul"
+  },
+  {
+   "koht": "Tabel 4",
+   "mooodik": "24 150; 39 267; 12 303; 8 521; 18 443",
+   "vana": "sama",
+   "uus": "sama",
+   "seis": "MUUTUMATU",
+   "allikas_uus": "calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",
+   "markus": ""
+  },
+  {
+   "koht": "Tabel 5 EURO-5K",
+   "mooodik": "tuvastus 93,4%",
+   "vana": "sama",
+   "uus": "sama",
+   "seis": "MUUTUMATU",
+   "allikas_uus": "calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl)",
+   "markus": ""
+  },
+  {
+   "koht": "Tabel 5 EURO-5K",
+   "mooodik": ">=1 acc (+)",
+   "vana": "61,4%",
+   "uus": "66,9% (1171/1751)",
+   "seis": "MUUTUNUD (paremaks)",
+   "allikas_uus": "calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl)",
+   "markus": ""
+  },
+  {
+   "koht": "Tabel 5 EURO-5K",
+   "mooodik": "a/r/f",
+   "vana": "49,4/22,4/28,2",
+   "uus": "58,7/13,0/28,3",
+   "seis": "MUUTUNUD",
+   "allikas_uus": "calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl)",
+   "markus": ""
+  },
+  {
+   "koht": "Tabel 5 DataverseNL",
+   "mooodik": "tuvastus 80,2%; FP 14,2%",
+   "vana": "sama",
+   "uus": "sama",
+   "seis": "MUUTUMATU",
+   "allikas_uus": "calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl)",
+   "markus": ""
+  },
+  {
+   "koht": "Tabel 5 DataverseNL",
+   "mooodik": ">=1 acc (+)",
+   "vana": "39,6%",
+   "uus": "48,3% (383/793)",
+   "seis": "MUUTUNUD (paremaks)",
+   "allikas_uus": "calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl)",
+   "markus": ""
+  },
+  {
+   "koht": "Tabel 5 DataverseNL",
+   "mooodik": "acc neg (%)",
+   "vana": "6,0%",
+   "uus": "7,1% (13/183)",
+   "seis": "MUUTUNUD (veidi halvemaks)",
+   "allikas_uus": "calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl)",
+   "markus": ""
+  },
+  {
+   "koht": "Tabel 5 DataverseNL",
+   "mooodik": "a/r/f",
+   "vana": "46,7/22,2/31,1",
+   "uus": "56,9/11,9/31,3",
+   "seis": "MUUTUNUD",
+   "allikas_uus": "calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl)",
+   "markus": ""
+  },
+  {
+   "koht": "Tabel 5 Graham",
+   "mooodik": "tuvastus 60,5%; FP 37,2%",
+   "vana": "sama",
+   "uus": "sama",
+   "seis": "MUUTUMATU",
+   "allikas_uus": "calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl)",
+   "markus": ""
+  },
+  {
+   "koht": "Tabel 5 Graham",
+   "mooodik": ">=1 acc (+)",
+   "vana": "33,8%",
+   "uus": "34,1% (568/1664)",
+   "seis": "MUUTUNUD (veidi paremaks)",
+   "allikas_uus": "calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl)",
+   "markus": ""
+  },
+  {
+   "koht": "Tabel 5 Graham",
+   "mooodik": "acc neg (%)",
+   "vana": "11,5%",
+   "uus": "21,3% (39/183)",
+   "seis": "MUUTUNUD (HALVEMAKS)",
+   "allikas_uus": "calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl)",
+   "markus": "negatiivsete tekstide tabamus aktsepteeritud reegliga kasvas; peamine kompromiss - autori otsus"
+  },
+  {
+   "koht": "Tabel 5 Graham",
+   "mooodik": "a/r/f",
+   "vana": "46,3/16,0/37,8",
+   "uus": "48,6/13,0/38,5",
+   "seis": "MUUTUNUD",
+   "allikas_uus": "calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl)",
+   "markus": ""
+  },
+  {
+   "koht": "Tabel 6",
+   "mooodik": "tuvastusveerg + kooskola 98,2% (594/605)",
+   "vana": "sama",
+   "uus": "sama",
+   "seis": "MUUTUMATU",
+   "allikas_uus": "calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl)",
+   "markus": "agree 527/50/17 muutumatu"
+  },
+  {
+   "koht": "Tabel 6 acc-veerg",
+   "mooodik": "Obligation",
+   "vana": "41,5%",
+   "uus": "51,7% (318/615)",
+   "seis": "MUUTUNUD (paremaks)",
+   "allikas_uus": "calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl)",
+   "markus": ""
+  },
+  {
+   "koht": "Tabel 6 acc-veerg",
+   "mooodik": "Permission",
+   "vana": "26,4%",
+   "uus": "27,4% (29/106)",
+   "seis": "MUUTUNUD (veidi paremaks)",
+   "allikas_uus": "calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl)",
+   "markus": ""
+  },
+  {
+   "koht": "Tabel 6 acc-veerg",
+   "mooodik": "Prohibition",
+   "vana": "47,6%",
+   "uus": "71,4% (15/21)",
+   "seis": "MUUTUNUD (paremaks)",
+   "allikas_uus": "calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl)",
+   "markus": ""
+  },
+  {
+   "koht": "Tabel 6 acc-veerg",
+   "mooodik": "Right/Power/TIE",
+   "vana": "47,8/44,4/20,0",
+   "uus": "47,8/44,4/20,0",
+   "seis": "MUUTUMATU",
+   "allikas_uus": "calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl)",
+   "markus": ""
+  },
+  {
+   "koht": "Tabel 6 acc-veerg",
+   "mooodik": "None",
+   "vana": "6,0%",
+   "uus": "7,1% (13/183)",
+   "seis": "MUUTUNUD (veidi halvemaks)",
+   "allikas_uus": "calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl)",
+   "markus": ""
+  },
+  {
+   "koht": "Tabel 7",
+   "mooodik": "aksepteerimise reeglid",
+   "vana": "617",
+   "uus": "648",
+   "seis": "MUUTUNUD",
+   "allikas_uus": "calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl)",
+   "markus": ""
+  },
+  {
+   "koht": "Tabel 7",
+   "mooodik": "staatusjaotus",
+   "vana": "acc 617; rev 213; fail 504",
+   "uus": "acc 648; rev 173; fail 513",
+   "seis": "MUUTUNUD",
+   "allikas_uus": "calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl)",
+   "markus": ""
+  },
+  {
+   "koht": "Tabel 7",
+   "mooodik": "tabamused pos",
+   "vana": "60,5% / 33,8%",
+   "uus": "60,5% / 34,1%",
+   "seis": "MUUTUNUD (veidi paremaks)",
+   "allikas_uus": "calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl)",
+   "markus": ""
+  },
+  {
+   "koht": "Tabel 7",
+   "mooodik": "tabamused neg",
+   "vana": "37,2% / 11,5%",
+   "uus": "37,2% / 21,3%",
+   "seis": "MUUTUNUD (HALVEMAKS)",
+   "allikas_uus": "calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl)",
+   "markus": ""
+  },
+  {
+   "koht": "Tabel 7",
+   "mooodik": "acc reeglitest pos lahtetekstiga",
+   "vana": "96,6% (596/617)",
+   "uus": "93,4% (605/648)",
+   "seis": "MUUTUNUD (halvemaks)",
+   "allikas_uus": "calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl)",
+   "markus": ""
+  },
+  {
+   "koht": "Tabel 7",
+   "mooodik": "kategooria kooskola koik",
+   "vana": "85,7% (863/1007)",
+   "uus": "85,7% (863/1007)",
+   "seis": "MUUTUMATU",
+   "allikas_uus": "calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl)",
+   "markus": ""
+  },
+  {
+   "koht": "Tabel 7",
+   "mooodik": "kategooria kooskola acc",
+   "vana": "87,2% (491/563)",
+   "uus": "85,9% (488/568)",
+   "seis": "MUUTUNUD (halvemaks)",
+   "allikas_uus": "calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl)",
+   "markus": ""
+  },
+  {
+   "koht": "r.295 tekst",
+   "mooodik": "Graham vahemikud",
+   "vana": "37,2->11,5 (neg); 60,5->33,8 (pos)",
+   "uus": "37,2->21,3 (neg); 60,5->34,1 (pos)",
+   "seis": "MUUTUNUD",
+   "allikas_uus": "calculations/fasttrack/external/summary_new.json (records_revalidated.jsonl)",
+   "markus": ""
+  },
+  {
+   "koht": "5.8 Singhal",
+   "mooodik": "ekstraktori reeglid 242 loigul",
+   "vana": "334 reeglit (vana jooks; artiklis arvu pole)",
+   "uus": "302 reeglit: accepted 97, review 56, rejected 149",
+   "seis": "UUS TULEMUS",
+   "allikas_uus": "calculations/singhal/records.jsonl (taistaasekstraktsioon 242 loiku)",
+   "markus": "taistaasekstraktsioon; 229 reeglit tekstiliselt sama, 73 lisandunud/105 kadunud peamiselt umbers grupeerimise tottu; sailinud reeglitel review->accepted 14, accepted->review 3"
+  },
+  {
+   "koht": "5.8 Singhal",
+   "mooodik": "OR_061 maksekohustuse kontroll",
+   "vana": "accepted",
+   "uus": "accepted (sama)",
+   "seis": "KONTROLLITUD",
+   "allikas_uus": "calculations/singhal/records.jsonl (taistaasekstraktsioon 242 loiku)",
+   "markus": ""
+  },
+  {
+   "koht": "5.8 Singhal",
+   "mooodik": "COPPA_020 'The internet shall be unlawful'",
+   "vana": "accepted",
+   "uus": "accepted (IKKA!)",
+   "seis": "HUMAN_REVIEW_PENDING",
+   "allikas_uus": "calculations/singhal/records.jsonl (taistaasekstraktsioon 242 loiku)",
+   "markus": "teadaolev valepositiiv: agent 'The internet' parit pealkirjast; deterministlik kontroll ei püüa - kaaluda kaitset voi artiklis mainimist"
+  },
+  {
+   "koht": "sisemine T1 risk x korrektsus",
+   "mooodik": "high/low/medium n",
+   "vana": "231/146/17",
+   "uus": "196/175/23",
+   "seis": "MUUTUNUD",
+   "allikas_uus": "calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",
+   "markus": "high oigete osakaal 75,8%->71,9%; low 93,8%->94,3%; medium 100%"
+  },
+  {
+   "koht": "sisemine T11",
+   "mooodik": "trusted low/medium laused",
+   "vana": "n=4814, keskm 21,29",
+   "uus": "n=5373, keskm 20,98",
+   "seis": "MUUTUNUD",
+   "allikas_uus": "calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",
+   "markus": ""
+  },
+  {
+   "koht": "sisemine",
+   "mooodik": "riskitasemed koik 39 267",
+   "vana": "high 33 254 / low 5 268 / medium 745",
+   "uus": "sama",
+   "seis": "MUUTUMATU",
+   "allikas_uus": "calculations/fasttrack/metrics/metrics.json + corpus/part00-07.jsonl (risk 5.8, sig 3.12, D0-D4 1.4)",
+   "markus": ""
+  }
+ ]
+}
