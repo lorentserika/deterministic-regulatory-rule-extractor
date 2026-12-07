@@ -1,0 +1,30 @@
+{
+ "source": "calculations/external/records.jsonl (taisjooks 2026-12-01)",
+ "note": "acc+lowrisk = formalization_eligible (accepted + risk_level low), artikli r.89 definitsioon",
+ "corpora": {
+  "euro5k": {
+   "neg_n": 3502,
+   "neg_acc": 1596,
+   "neg_acc_low": 1201,
+   "pos_n": 1751,
+   "pos_acc": 1172,
+   "pos_acc_low": 937
+  },
+  "minkova": {
+   "neg_n": 183,
+   "pos_n": 793,
+   "pos_acc": 388,
+   "pos_acc_low": 324,
+   "neg_acc": 13,
+   "neg_acc_low": 10
+  },
+  "graham": {
+   "pos_n": 1664,
+   "pos_acc": 558,
+   "pos_acc_low": 382,
+   "neg_n": 183,
+   "neg_acc": 39,
+   "neg_acc_low": 20
+  }
+ }
+}

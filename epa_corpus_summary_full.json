@@ -1,0 +1,36 @@
+{
+ "allikas": "calculations/corpus/part00..07.jsonl (taisjooks 2026-12-01, dedup 22 segmenti, -240 kirjet)",
+ "reegleid_kokku": 39402,
+ "meetodite_jaotus": {
+  "deontic_modal": 7455,
+  "hint_fallback": 18435,
+  "explicit_conditional": 872,
+  "postposed_conditional": 575,
+  "operational_signal": 1063,
+  "conditional_unresolved": 8511,
+  "modalless_obligation": 2147,
+  "constitutive_rule": 136,
+  "soft_modal": 118,
+  "enumerated_rule": 60,
+  "heading_conditional": 30
+ },
+ "struktureeritud_12303_analoog": 12456,
+ "kontrollistaatuse_jaotus_koik": {
+  "rejected": 25410,
+  "review": 7468,
+  "accepted": 6524
+ },
+ "T2_struktureeritud_staatused": {
+  "rejected": 4147,
+  "review": 1785,
+  "accepted": 6524
+ },
+ "riskitasemete_jaotus": {
+  "high": 33272,
+  "low": 5380,
+  "medium": 750
+ },
+ "T3_405_valim": {
+  "pohjendus": "frozen_405/rerun_405_frozen_cases.json on sama koodi ja sisendiga mis fasttrack-is (30.11) -> T3 jaab kehtima: 198/209 (94,7%), Fisher p=8,3e-11"
+ }
+}
